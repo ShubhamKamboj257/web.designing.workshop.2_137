@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vowel or Consonant Checker</title>
+</head>
+<body>
+
+    <h2>Vowel or Consonant Checker</h2>
+
+    <input type="text" id="char" maxlength="1" placeholder="Enter a character">
+    <button onclick="checkCharacter()">Check</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+        function checkCharacter() {
+
+            let ch = document.getElementById("char").value.toLowerCase();
+
+            if(ch >= 'a' && ch <= 'z')
+            {
+                if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u')
+                    document.getElementById("result").innerHTML = "Vowel";
+                else
+                    document.getElementById("result").innerHTML = "Consonant";
+            }
+            else
+            {
+                document.getElementById("result").innerHTML = "Please enter a valid alphabet.";
+            }
+        }
+    </script>
+
+</body>
+</html>
